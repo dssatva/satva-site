@@ -64,7 +64,7 @@ header .who{display:inline-block;margin-top:10px;background:#fffaf0;color:#3f5a3
   <h1>Order stock from DS SATVA</h1>
   <p class="who" id="who"></p>
   <p>For approved SATVA Sahelis · choose the packs you need and send the order to DS SATVA on WhatsApp</p>
-  <p class="free" id="free">🚚 Order above ₹499 and get free delivery</p>
+  <p class="free" id="free">🚚 Order above ₹699 and get free delivery</p>
 </header>
 <main>
   <h2>1. Choose packs</h2>
@@ -187,8 +187,8 @@ function items(){ const out=[]; P.forEach(([k,n,sz],i)=>sz.forEach(([s,pr],j)=>{
 function totals(){
   const it = items(), packs = it.reduce((a,x)=>a+x.q,0), sum = it.reduce((a,x)=>a+x.q*x.pr,0);
   document.getElementById("cnt").textContent = packs ? "Packs in this order" : "No packs yet";
-  const fr = document.getElementById("free"), left = 500 - sum;
-  fr.textContent = !packs || left > 0 ? (packs ? `🚚 Add ${rs(left)} more to get free delivery (order above ₹499)` : "🚚 Order above ₹499 and get free delivery") : "🎉 You get free delivery on this order!";
+  const fr = document.getElementById("free"), left = 700 - sum;
+  fr.textContent = !packs || left > 0 ? (packs ? `🚚 Add ${rs(left)} more to get free delivery (order above ₹699)` : "🚚 Order above ₹699 and get free delivery") : "🎉 You get free delivery on this order!";
   document.getElementById("sum").textContent = packs ? `${packs} pack${packs===1?"":"s"} · you pay ${rs(calc(sum).pay)}` : "0 packs";
 }
 const v = id => document.getElementById(id).value.trim();
@@ -205,7 +205,7 @@ document.getElementById("send").onclick = () => {
     `📦 *Stock order – SATVA Saheli ${ID}*`, `👤 ${NAME} · 📞 +91 ${PH}`, "",
     ...it.map((x,k)=>`${k+1}. ${x.n} – ${x.s} × ${x.q} packs = ${rs(x.q*x.pr)}`), "", `Order value: ${packs} packs · ${rs(sum)}`, `Commission ${PCT}%: −${rs(c)}`, `*You pay: ${rs(pay)}*`, "",
     `🏠 *Deliver to:* ${v("house")}, ${v("addr")}${v("land") ? ", near " + v("land") : ""} – ${v("pin")}`,
-    sum > 499 ? "🚚 *Free delivery* (order above ₹499)" : "🚚 Order is ₹499 or below – delivery charge applies",
+    sum > 699 ? "🚚 *Free delivery* (order above ₹699)" : "🚚 Order is ₹699 or below – delivery charge applies",
     v("msg") ? `📝 *Note:* ${v("msg")}` : null
   ].filter(l=>l!==null).join("\n");
   // also record the order in the DS SATVA Saheli sheet (StockOrders tab); WhatsApp opens right after
