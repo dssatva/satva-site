@@ -363,3 +363,22 @@
   [].forEach.call(c.querySelectorAll("img"), function (im) { im.loading = "lazy"; im.alt = ""; });
   art.appendChild(c);
 })();
+
+/* 26 Nov 2026, owner (PHONES ONLY): "Enquire for prices / Customise your kit is
+   coming 3 times - link everything to the last scanner only". On phones the
+   Customise buttons, the footer Enquire button and the kit card's "Not ordered
+   yet" tag are hidden (CSS "PHONE: ONE WAY TO ORDER" in center-8002.css), and the
+   remaining "Enquire for prices" buttons scroll to the QR card in the footer. */
+(function () {
+  var phone = window.matchMedia("(max-width:760px)");
+  document.addEventListener("click", function (e) {
+    if (!phone.matches) return;
+    /* 26 Nov (later), owner: "link all the places, so that wherever they click, they come to the same place" - also Buy the kit and the hero kit button. */
+    var a = e.target.closest && e.target.closest(".kc-enq, .kk-enq, .kk-buy, .kitpill");
+    var qr = document.querySelector("#contact .forder");
+    if (!a || !qr) return;
+    e.preventDefault(); e.stopPropagation();
+    qr.scrollIntoView({ behavior: "smooth", block: "center" });
+    qr.classList.remove("forder-hi"); void qr.offsetWidth; qr.classList.add("forder-hi");
+  }, true);
+})();

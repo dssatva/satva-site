@@ -6123,3 +6123,15 @@ a.kk-enq{display:inline-flex;align-items:center;justify-content:center}
   #pgrid .kitcust .kc-btn{padding:0 12px;font-size:12.5px}
   #pgrid .kitcust .otag-in{font-size:9.5px;padding:7px 12px 7px 18px;right:20px}
 }
+/*
+===== PHONE: ONE WAY TO ORDER (26 Nov 2026, owner) =====
+   Phones only. "Customise your kit" and "Enquire for prices" were shown 3 times;
+   now only the footer QR card is the way to order. Kit card + kit block keep one
+   "Enquire for prices" that scrolls to the QR (js/kit-custom-8002.js). */
+@media (max-width:760px){
+  .kitcust .kc-btn, .kitcust .otag-in, #kit .kk-cust, #contact .fenq{display:none !important}
+  .kitcust .kc-row, #kit .kk-btns{justify-content:center}
+  #kit .kk-enq, .kitcust .kc-enq{width:100%;text-align:center}
+  #contact .forder.forder-hi{animation:forderHi 1.4s ease 2}
+}
+@keyframes forderHi{0%,100%{box-shadow:0 0 0 0 rgba(85,113,78,0)}50%{box-shadow:0 0 0 8px rgba(85,113,78,.35)}}
