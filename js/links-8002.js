@@ -56,8 +56,7 @@
     row.className = "rs-links";
     row.innerHTML =
       '<button type="button" class="btn-gold rs-see">See ' + name + ' in our range</button>' +
-      '<a class="btn-ghost" target="_blank" rel="noopener" href="' + WA +
-        encodeURIComponent("Namaskar! I would like to order " + name + ".") + '">Order on WhatsApp</a>';
+      '<a class="btn-ghost" href="/order/">Check price &amp; order</a>';   /* 29 Nov 2026, owner: all orders go to /order/ */
     body.appendChild(row);
     row.querySelector(".rs-see").addEventListener("click", function () {
       sheet.close();

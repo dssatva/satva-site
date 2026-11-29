@@ -60,7 +60,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1&family=Jost:wght@300..600&family=Tiro+Devanagari+Hindi&family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site-index.css?v=2026112601">
+<link rel="stylesheet" href="css/site-index.css?v=2026112901">
 <!-- Google Analytics (visitor count) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WDFTP0CX37"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-WDFTP0CX37");</script>
@@ -310,9 +310,9 @@
           <!-- 22 Oct 2026, owner: title only "Healthy Grocery Kit" (Whole kitchen / Your Kitchen removed), "kitchen essentials" in the paragraph, button in the footer green. -->
           <h2 class="dsp">Healthy Grocery <span class="goldtext">Kit</span></h2>
           <p>Everyday kitchen essentials, packed together &mdash; the spices, home-made masalas, salt, sweeteners and seeds a kitchen goes through every week, all pure and packed by SATVA.</p>
-          <!-- 27 Oct 2026, owner: this button opens the "Customise your kit" picker (data-kitcustom); the WhatsApp link stays as the fallback. -->
-          <a class="pill kitpill" href="https://wa.me/919689888822?text=Namaskar%21%20I%20would%20like%20to%20order%20the%20Satva%20Healthy%20Grocery%20Kit." target="_blank" rel="noopener" data-kitcustom>
-            <span>Order the kit on WhatsApp</span>
+          <!-- 29 Nov 2026, owner: every order button goes to the order page (/order/), labelled "Check price &amp; order". -->
+          <a class="pill kitpill" href="/order/">
+            <span>Check price &amp; order</span>
             <span class="parrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M12 5l7 7-7 7"/></svg></span>
           </a>
         </div>
@@ -799,7 +799,7 @@
       <div class="kk-cta">
         <!-- 14 Nov 2026, owner: Sahelis join through the website -> /join/ (request form, owner approves, then her own order link). -->
         <a class="btn-gold" href="/join/">Apply to Become a Satva Saheli</a>
-        <a class="kk-buy" href="https://wa.me/919689888822?text=Namaskar%21%20I%20would%20like%20to%20buy%20the%20Satva%20Healthy%20Grocery%20Kit." data-kitbuy>Buy the kit</a>
+        <a class="kk-buy" href="/order/">Check price &amp; order</a>
       </div>
       <p class="kk-sign"><b>DS SATVA FOODS</b> <i>Dil Se Pure&hellip; Empowering Lives.</i> <a class="kk-tel" href="tel:+919689888822">+91-9689888822</a></p>
     </div>
@@ -840,8 +840,8 @@
       <div class="kk-foot">
         <p>Pick your own.</p>
         <div class="kk-btns">
-          <a class="kk-enq" href="/order/">Enquire for prices</a>
-          <button type="button" class="btn-gold kk-cust" data-kitcustom>Customise your kit <span aria-hidden="true">&rarr;</span></button>
+          <!-- 29 Nov 2026, owner: one button, "Check price & order", to /order/ (Customise your kit removed). -->
+          <a class="kk-enq" href="/order/">Check price &amp; order</a>
         </div>
       </div>
     </div>
@@ -945,7 +945,6 @@
       <!-- 15 Oct 2026, owner: the phone number with a WhatsApp symbol here.
            Styles: .fphone in css/center-8002.css. -->
       <a class="fphone" href="https://wa.me/919689888822?text=Namaste%21%20Please%20send%20me%20the%20SATVA%20price%20list." target="_blank" rel="noopener" aria-label="WhatsApp +91-9689888822"><svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1s-.8 1-1 1.2c-.2.2-.4.3-.7.1a8.2 8.2 0 0 1-2.4-1.5 9.1 9.1 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.7l.6-.7c.1-.2.2-.4.1-.6l-.9-2.1c-.2-.5-.4-.5-.6-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.1.2 2 3.2 4.9 4.4 2.4 1 2.9.8 3.4.8.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 21.5c-1.7 0-3.4-.5-4.9-1.3l-3.4.9.9-3.3A9.4 9.4 0 0 1 2.6 12 9.4 9.4 0 0 1 12 2.6 9.4 9.4 0 0 1 21.4 12 9.4 9.4 0 0 1 12 21.5z"/></svg><span>+91-9689888822</span></a>
-      <a class="fenq" href="/order/">Enquire for prices</a>
       </div>
       <!-- 13 Nov 2026, owner: "a section saying scan this code to order on WhatsApp".
            QR goes to dssatva.com/order (orders reach WhatsApp 96898 88822).
@@ -957,7 +956,7 @@
         <div class="forder-t">
           <b>Scan this code to order on WhatsApp</b>
           <span>Pick products, add your address, and your order comes straight to us.</span>
-          <a href="/order/">Order now &rarr;</a>
+          <a href="/order/">Check price &amp; order &rarr;</a>
         </div>
       </div>
     </div>
@@ -1106,8 +1105,9 @@ document.addEventListener("click", function (e) {
 </script>
 <script src="js/lazy-video-8002.js?v=202611171621"></script>
 <script src="js/satva.js?v=202611191"></script>
-<script src="js/kit-custom-8002.js?v=2026112602"></script>
+<script src="js/kit-custom-8002.js?v=2026112901"></script>
 <script src="js/cart-8002.js?v=202611193"></script>
+<script src="js/one-order.js?v=2026112901"></script>
 <script src="js/strip-arrows-8002.js?v=202611171621"></script>
 <script src="js/chilli-varieties-8002.js?v=202611191"></script>
 <script>
@@ -1176,7 +1176,7 @@ document.addEventListener("click", function (e) {
   })();
 </script>
 <script src="js/recipes-rotate-8002.js?v=202611181830"></script>
-<script src="js/links-8002.js?v=202611171621"></script>
+<script src="js/links-8002.js?v=2026112901"></script>
 <script src="js/grind.js?v=202611171621"></script>
 
 <script>

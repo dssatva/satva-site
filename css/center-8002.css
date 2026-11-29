@@ -1975,3 +1975,12 @@ a.kk-enq{display:inline-flex;align-items:center;justify-content:center}
   #contact .forder.forder-hi{animation:forderHi 1.4s ease 2}
 }
 @keyframes forderHi{0%,100%{box-shadow:0 0 0 0 rgba(85,113,78,0)}50%{box-shadow:0 0 0 8px rgba(85,113,78,.35)}}
+
+/* ===== ONE ORDER PAGE (29 Nov 2026, owner) =====
+   Both screens. Every order button goes to /order/ and reads "Check price & order"
+   (index.html + js/one-order.js). Redundant buttons removed: Customise your kit
+   (kit card + kit block), the kit card picked-items line, the footer Enquire
+   button and the floating cart button. */
+.kitcust .kc-btn, .kitcust .kc-count, #kit .kk-cust, #contact .fenq, .cartfab{display:none !important}
+.kitcust .kc-row, #kit .kk-btns{justify-content:center}
+.kitcust .kc-enq{flex:1 1 100%;text-align:center}

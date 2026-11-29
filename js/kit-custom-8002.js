@@ -364,7 +364,9 @@
   art.appendChild(c);
 })();
 
-/* 26 Nov 2026, owner (PHONES ONLY): "Enquire for prices / Customise your kit is
+/* SUPERSEDED 29 Nov 2026 by js/one-order.js (every order button -> /order/, both screens);
+   its window click catcher runs first, so this scroll-to-QR never fires now.
+   26 Nov 2026, owner (PHONES ONLY): "Enquire for prices / Customise your kit is
    coming 3 times - link everything to the last scanner only". On phones the
    Customise buttons, the footer Enquire button and the kit card's "Not ordered
    yet" tag are hidden (CSS "PHONE: ONE WAY TO ORDER" in center-8002.css), and the
