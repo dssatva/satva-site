@@ -1981,6 +1981,7 @@ a.kk-enq{display:inline-flex;align-items:center;justify-content:center}
    (index.html + js/one-order.js). Redundant buttons removed: Customise your kit
    (kit card + kit block), the kit card picked-items line, the footer Enquire
    button and the floating cart button. */
-.kitcust .kc-btn, .kitcust .kc-count, #kit .kk-cust, #contact .fenq, .cartfab{display:none !important}
-.kitcust .kc-row, #kit .kk-btns{justify-content:center}
-.kitcust .kc-enq{flex:1 1 100%;text-align:center}
+/* 29 Nov (later), owner: "keep it like the previous yellow rounded only" - the one
+   button in the kit card and kit box is the yellow .btn-gold (kc-btn / kk-cust). */
+.kitcust .kc-enq, .kitcust .kc-count, #kit .kk-enq, #contact .fenq, .cartfab{display:none !important}
+body .kitcust .kc-row .kc-btn, body #kit .kk-btns .kk-cust{display:inline-flex !important}

@@ -22,8 +22,9 @@
   }, true);
 
   function relabel() {
-    [].forEach.call(document.querySelectorAll(".kc-enq"), function (a) {
-      if (a.textContent !== LABEL) a.textContent = LABEL;
+    /* 29 Nov (later): the yellow Customise button becomes the one button */
+    [].forEach.call(document.querySelectorAll(".kc-btn"), function (a) {
+      if (a.getAttribute("data-oo") !== "1") { a.innerHTML = LABEL + ' <span aria-hidden="true">&rarr;</span>'; a.setAttribute("data-oo", "1"); }
     });
     [].forEach.call(document.querySelectorAll(".cart-add span"), function (s) {
       if (s.textContent !== LABEL) s.textContent = LABEL;
