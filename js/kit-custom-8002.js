@@ -69,7 +69,7 @@
     '<div class="kc-copy"><p class="kc-kick">Healthy Grocery Kit &middot; made to order</p>' +
       '<h3 class="kc-h">Build your own kit</h3>' +
       '<p class="kc-d2">Pick only the masalas and staples your kitchen uses, in the size you need. Our Sahelis pack it fresh, just for you.</p>' +
-      '<div class="kc-sz"><span>100 g</span><span>200 g</span></div>' +
+      '<div class="kc-sz"><span>50 g</span><span>100 g</span><span>200 g</span><span>500 g</span><span>1 kg</span></div>' +   /* 30 Nov 2026: all 5 sizes */
       '<button type="button" class="btn-gold kc-btn">Customise your kit <span aria-hidden="true">&rarr;</span></button>' +
       '<p class="kc-count" aria-live="polite"></p></div></div>' +
     '<div class="kc-strip" aria-hidden="true"><div class="kc-track">' + stripHTML + stripHTML + '</div></div>';
