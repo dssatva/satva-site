@@ -204,7 +204,8 @@
      delete its name from this list (its entry above and its journey data
      are untouched). Named in HIDDEN too, so a recipe that calls for one
      reads it as a plain ingredient rather than something we sell. */
-  var HELD_BACK = ["Coriander Powder", "Black Pepper", "Biryani Masala"];
+  /* 30 Nov 2026, owner: Coriander Powder is on the final rate card - shown again ("add"). */
+  var HELD_BACK = ["Black Pepper", "Biryani Masala"];
   HELD_BACK.forEach(function (n) { HIDDEN.push(n); });
   PRODUCTS = PRODUCTS.filter(function (p) { return HELD_BACK.indexOf(p.en) < 0; });
 
