@@ -6145,3 +6145,6 @@ a.kk-enq{display:inline-flex;align-items:center;justify-content:center}
    button in the kit card and kit box is the yellow .btn-gold (kc-btn / kk-cust). */
 .kitcust .kc-enq, .kitcust .kc-count, #kit .kk-enq, #contact .fenq, .cartfab{display:none !important}
 body .kitcust .kc-row .kc-btn, body #kit .kk-btns .kk-cust{display:inline-flex !important}
+/* 4 Dec 2026, owner: remove the "Check price & order" button under the Grocery Kit
+   list (section below Saheli). Owner's screenshot was the computer layout, so both screens. */
+html body #kit .kk-btns .kk-cust{display:none !important}
